@@ -1,6 +1,6 @@
 asgiref==3.8.1
 crispy-bootstrap4==2024.10
-crispy-bootstrap5==2024.10
+crispy-bootstrap5==2026.9
 Django==5.1.1
 django-crispy-forms==2.3
 flake8==7.1.1
